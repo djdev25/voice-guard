@@ -1,0 +1,11 @@
+
+{
+  "name": "VoiceGuard AI",
+  "description": "A digital immune system for human voices using AI to detect synthetic deepfakes and clones.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "permissions": [
+    "notifications"
+  ]
+}
